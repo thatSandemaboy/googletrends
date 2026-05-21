@@ -2,6 +2,14 @@
 
 A resilient Python script that extracts Google Trends interest-over-time data for multiple search terms across multiple countries. Features automatic resume capability and failure isolation.
 
+## Why This Exists
+
+Google Trends is useful for market and research questions, but manual downloads are slow, inconsistent, and easy to lose track of. This script makes the extraction process repeatable: define terms, run country-by-country collection, resume after failures, and produce analysis-ready CSV output.
+
+## Portfolio Note
+
+This is a small data-collection utility. The interesting part is operational resilience: retries, rate-limit handling, checkpointed output, and reproducible extraction settings.
+
 ## Features
 
 - **Resilient extraction** - Saves data per search term, isolating failures
